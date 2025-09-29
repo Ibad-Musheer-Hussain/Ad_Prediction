@@ -1,0 +1,1 @@
+This is a personal learning project to predict whether a user will click on an ad using demographic and timestamp data. It involves data cleaning, feature engineering, and testing models like Naive Bayes, Decision Tree, Random Forest, and Logistic Regression to compare accuracy and performance using Python and Scikit-learn.
